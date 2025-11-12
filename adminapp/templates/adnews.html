@@ -1,0 +1,50 @@
+{%extends 'adminparent.html'%}
+{%block body%}
+
+<div class="row">
+  <div class="col-sm-12">
+    <h1 class="text-center text-light">Admin News</h1>
+  </div>
+</div>
+
+<div class="row">
+  <div class="col-md-8 mx-auto">
+    <form action="" method="post" class="w-75 rounded-3 bg-light shadow-lg mx-auto p-5">
+      {%csrf_token%}
+      <h5>Add News</h5>
+      <br>
+      <input type="text" placeholder="Enter Title" name="title" class="form-control border border-dark">
+      <br>
+      <textarea type="text" placeholder="Description" name="desc" class="form-control border border-dark"></textarea>
+      <br>
+      <input type="submit" value="Add News" class="btn btn-dark form-control">
+    </form>
+  </div>
+</div>
+
+<div class="row mt-4">
+  <div class="col-md-8 mx-auto p-4 bg-light rounded-4 table-responsive">
+    <h5>View News</h5>
+    <table class="table table-light text-dark">
+      <tr>
+        <th>S.No.</th>
+        <th>Title</th>
+        <th>Desc</th>
+        <th colspan="2">Action</th>
+      </tr>
+      
+      {%for i in news%}
+      <tr>
+        <td>{{forloop.counter}} </td>
+        <td>{{i.title}} </td>
+        <td>{{i.desc}} </td>
+        <td><a href="" class="btn btn-sm btn-warning"><i class="fa fa-edit"></i></a></td>
+        <td><a href="{%url 'adminapp:addelnews' i.id%}" class="btn btn-sm btn-danger"><i class="fa fa-trash"></i></a></td>
+      </tr>
+      {%endfor%}
+      
+    </table>
+  </div>
+</div>
+
+{%endblock%}

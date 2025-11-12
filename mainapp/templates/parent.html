@@ -1,0 +1,231 @@
+{%load static%}
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Welcome To Biotech Park</title>
+  <link rel="website icon" href="{%static 'img/biologo.png'%}">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/splidejs/4.1.4/css/splide.min.css"
+    integrity="sha512-KhFXpe+VJEu5HYbJyKQs9VvwGB+jQepqb4ZnlhUF/jQGxYJcjdxOTf6cr445hOc791FFLs18DKVpfrQnONOB1g=="
+    crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="{%static 'css/style.css'%}">
+</head>
+
+<body class="w-100">
+
+  
+  <!-- outer start -->
+  <div class="container-fluid w-100 p-0">
+    
+    <!-- top header start -->
+    <div class="row bg-primary t-header">
+      <div class="col-sm-6">
+        <p class="text-white m-2 fw-semibold"><i class="fa fa-regular fa-clock"></i> The Biotech Park Is Open From
+          10:00
+          am to 5:00 pm
+        </p>
+      </div>
+      <div class="col-sm-6 d-flex justify-content-end">
+        <div class="p-2 fs-5">
+          <i class="text-success bg-white fa fa-brands fa-facebook p-1 pe-4 rounded-3"></i>
+        </div>
+        <div class="p-2 fs-5">
+          <i class="text-success bg-white fa fa-brands fa-twitter p-1 pe-4 rounded-3"></i>
+        </div>
+        <div class="p-2 fs-5 me-3">
+          <i class="text-success bg-white fa fa-brands fa-youtube p-1 pe-4 rounded-3"></i>
+        </div>
+        <div class="p-2 fs-5 me-3">
+          <a href="{%url 'mainapp:adlogin'%}" class="btn btn-sm btn-outline-dark rounded-3">Admin</a>
+        </div>
+        <div class="p-2 fs-5 me-3">
+          <a href="{%url 'mainapp:reg'%}" class="btn btn-sm btn-outline-dark rounded-3">Registration</a>
+        </div>
+        <div class="p-2 fs-5 me-3">
+          <a href="{%url 'mainapp:login'%}" class="btn btn-sm btn-outline-dark rounded-3">Login</a>
+        </div>
+      </div>
+    </div>
+    <!-- top header end -->
+
+
+    <!-- nav bar start -->
+    <div class="row p-3 nbar sticky-top">
+      <div class="col-sm-5 d-flex pb-2 pt-3">
+        <span>
+          <img src="{%static 'img/Biotech logo.jpg'%}" class="img-fluid me-3" alt="">
+        </span>
+        <span>
+          <h3 class="text-white mt-1">Biotech Park, Lucknow</h3>
+          <h6 class="text-white">Where cutting edge science prospers...</h6>
+        </span>
+      </div>
+    
+      <div class="col-sm-7 pt-2 mt-3 ps-5">
+        
+        <p class="text-white">
+          
+          <div class="dropdown text-white d-flex gap-2">
+            
+            <a href="{%url 'mainapp:index'%}" class="text-decoration-none text-white">Home</a>|
+            
+            <a class="text-decoration-none text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              The Park |
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Organization</a></li>
+              <li><a class="dropdown-item" href="#">Why Biotech Park Lucknow</a></li>
+              <li><a class="dropdown-item" href="{%url 'mainapp:location'%}">Locations</a></li>
+              <li><a class="dropdown-item" href="{%url 'mainapp:certificate'%}">Certifications</a></li>
+              <li><a class="dropdown-item" href="#">Our Collaborators</a></li>
+              <li><a class="dropdown-item" href="#">Knowledge Network</a></li>
+              <li><a class="dropdown-item" href="#">Outreach Activities</a></li>
+              <hr class="m-0">
+              <li><a class="dropdown-item ms-1" href="#"><b>The People</b></a></li>
+              <hr class="m-0">
+              <li><a class="dropdown-item" href="#">CEO</a></li>
+              <li><a class="dropdown-item" href="#">Distinguished Science & Members</a></li>
+              <li><a class="dropdown-item" href="#">Scientific Staff</a></li>
+              <li><a class="dropdown-item" href="#">Administration</a></li>
+              <li><a class="dropdown-item" href="#">Technical Support</a></li>
+            </ul>
+            <a class="text-decoration-none text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Facilities |
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="{%url 'mainapp:service'%}">Services</a></li>
+              <li><a class="dropdown-item" href="#">Research Park & Labs</a></li>
+              <li><a class="dropdown-item" href="#">Conference Hall</a></li>
+            </ul>
+            <a class="text-decoration-none text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Skill Development |
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">HRD Overview</a></li>
+              <li><a class="dropdown-item" href="#">Training Program & Educationsl Outreach</a></li>
+              <hr class="m-0">
+              <li><a class="dropdown-item ms-1" href="#">Certificate Courses Approved By Baba Saheb Bhimrao Ambedkar University</a></li>
+              <hr class="m-0">
+              <li><a class="dropdown-item" href="#">Up Skill Development Mission Sponsored Program</a></li>
+              <li><a class="dropdown-item" href="#">Vocational Training</a></li>
+            </ul>
+            <a class="text-decoration-none text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Business |
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Tenders</a></li>
+              <li><a class="dropdown-item" href="#">Poilicy Documents</a></li>
+              <li><a class="dropdown-item" href="#">Resident Companies</a></li>
+              <li><a class="dropdown-item" href="#">Biotech Funding</a></li>
+            </ul>
+            <a class="text-decoration-none text-white" href="#" role="button" aria-expanded="false">
+              Success Stories |
+            </a>
+            <a class="text-decoration-none text-white" href="#" role="button" aria-expanded="false">
+              News & Events |
+            </a>
+            <a class="text-decoration-none text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Contact Us
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Training Program For Student From North-East India</a></li>
+              <li><a class="dropdown-item" href="#">Training Program</a></li>
+              <li><a class="dropdown-item" href="#">Services</a></li>
+              <li><a class="dropdown-item" href="#">General</a></li>
+            </ul>
+          </div>
+        </p>
+      </div>
+    </div>
+    <!-- nav bar end -->
+    
+
+    <!-- main start -->
+    {%block body%}
+
+    {%endblock%}
+    <!-- main end -->
+     
+    
+    <!-- footer start -->
+    <div class="row nbar p-5">
+      <div class="col-sm-4 mt-5">
+        <h4 class="text-white">Bio Teck Park Lucknow</h4>
+        <p class="text-white">Biotech Park Sector G, Jankipuram, Kursi Road, Lucknow - 226021 Uttar Pradesh - INDIA</p>
+        <p class="text-white"><span class="text-bold"><i class="fa fa-phone"></i> Phone:</span> 91 522 4012091, 2365050
+        </p>
+        <p class="text-white"><span class="text-bold"><i class="fa fa-envelope"></i> Email:</span>
+          psceo@biotechpark.org.in
+        </p>
+        <p class="text-white"><span class="text-bold"><i class="fa fa-envelope"></i> Email:</span>
+          services@biotechpark.org.in</p>
+        <p class="text-white"><span class="text-bold"><i class="fa fa-envelope"></i> Email:</span>
+          psceo@biotechpark.org.in
+        </p>
+        <p class="text-white"><span class="text-bold"><i class="fa fa-envelope"></i> Email:</span>
+          trainingprograms@biotechpark.org.in</p>
+        <div class="d-flex">
+          <i class="text-white m-1 fa fa-brands fa-instagram"></i>
+          <i class="text-white m-1 fa fa-brands fa-twitter"></i>
+          <i class="text-white m-1 fa fa-brands fa-facebook"></i>
+          <i class="text-white m-1 fa fa-brands fa-linkedin"></i>
+          <i class="text-white m-1 fa fa-brands fa-google"></i>
+        </div>
+      </div>
+      <div class="col-sm-2 mt-5">
+        <h4 class="text-white">Bio-Teck Info</h4>
+        <p class="text-white"><span class="text-bold"><i class="fa-solid fa-arrow-up-right-from-square"></i> Policies
+        </p>
+        <p class="text-white"><span class="text-bold"><i class="fa-solid fa-arrow-up-right-from-square"></i> Usefull
+            Links
+        </p>
+        <p class="text-white"><span class="text-bold"><i class="fa-solid fa-arrow-up-right-from-square"></i> Networks
+        </p>
+        <p class="text-white"><span class="text-bold"><i class="fa-solid fa-arrow-up-right-from-square"></i> Reasearch
+            Park
+        </p>
+        <p class="text-white"><span class="text-bold"><i class="fa-solid fa-arrow-up-right-from-square"></i> Contact Us
+        </p>
+      </div>
+      <div class="col-sm-2 mt-5">
+        <h4 class="text-white">Important Links</h4>
+        <p class="text-white"><span class="text-bold"><i class="fa-solid fa-arrow-up-right-from-square"></i> Tenders</p>
+        <p class="text-white"><span class="text-bold"><i class="fa-solid fa-arrow-up-right-from-square"></i> Downloads
+        </p>
+        <p class="text-white"><span class="text-bold"><i class="fa-solid fa-arrow-up-right-from-square"></i> E-Calender
+        </p>
+        <p class="text-white"><span class="text-bold"><i class="fa-solid fa-arrow-up-right-from-square"></i> Directory
+        </p>
+        <p class="text-white"><span class="text-bold"><i class="fa-solid fa-arrow-up-right-from-square"></i> WebMail</p>
+      </div>
+      <div class="col-sm-4 mt-5">
+        <h4 class="text-white">Certification</h4>
+        <img src="{%static 'img/certification.jpg'%}" style="height: 200px;" alt="">
+      </div>
+    </div>
+
+    <div class="row bg-white text-center pt-2">
+      <p>© Copyright 2024 Designed & Developed By | Softpro India Computer Technologies (P) Ltd.</p>
+    </div>
+    <!-- footer end -->
+
+  </div>
+  <!-- outer end -->
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+    crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/splidejs/4.1.4/js/splide.min.js"
+    integrity="sha512-4TcjHXQMLM7Y6eqfiasrsnRCc8D/unDeY1UGKGgfwyLUCTsHYMxF7/UHayjItKQKIoP6TTQ6AMamb9w2GMAvNg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="{%static 'js/script.js'%}"></script>
+</body>
+
+</html>

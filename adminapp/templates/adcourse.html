@@ -1,0 +1,49 @@
+{%extends 'adminparent.html'%}
+{%block body%}
+
+<div class="row">
+  <div class="col-sm-12">
+    <h1 class="text-center text-light">Admin Course</h1>
+  </div>
+</div>
+
+<div class="row">
+  <div class="col-md-8 mx-auto">
+    <form action="" method="post" class="w-75 mx-auto p-5 rounded-5 bg-light text-dark shadow-lg">
+      {%csrf_token%}
+      <h5>Add Course</h5>
+      <br>
+      <label for="">Enter Course Name</label>
+      <input type="text" value="{{b.name}}" name="name" class="border border-dark form-control">
+      <br>
+      <input type="submit" value="Add Course" class="btn btn-dark form-control">
+    </form>
+  </div>
+</div>
+
+<div class="row my-5">
+  <div class="col-md-8 mx-auto bg-light p-4 rounded-4">
+    <h5>View Course</h5>
+    <table class="table table-light">
+      <tr>
+        <th>S.No.</th>
+        <th>Course Name</th>
+        <th colspan="2">Action</th>
+      </tr>
+
+      {%for i in br%}
+      <tr>
+        <td>{{forloop.counter}}</td>
+        <td>{{i.name}}</td>
+        <td><a href="{%url 'adminapp:editcourse' i.id %}" class="btn btn-sm btn-warning"><i class="fa fa-edit"></i></a>
+        </td>
+        <td><a href="{%url 'adminapp:deletecourse' i.id %}" class="btn btn-sm btn-danger"><i
+              class="fa fa-trash"></i></a></td>
+      </tr>
+      {%endfor%}
+
+    </table>
+  </div>
+</div>
+
+{%endblock%}

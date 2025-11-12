@@ -1,0 +1,97 @@
+{%extends 'adminparent.html'%}
+{%block body%}
+
+<!-- <div class="row">
+  <div class="col-sm-12">
+    <h1 class="text-center text-light">Study Material</h1>
+  </div>
+</div> -->
+
+<div class="row">
+  <div class="col-md-8 mx-auto">
+    <form action="" method="post" enctype="multipart/form-data" class="w-75 mx-auto p-4 pt-4 rounded-4 bg-light text-dark shadow-lg">
+      {%csrf_token%}
+      
+      {%if st%}
+      <h5 class="text-center">Update Study Material</h5>
+      {%else%}
+      <h5 class="text-center">Add Study Material</h5>
+      {%endif%}
+      
+      <br>
+      <label for="">Select Course:</label>
+      <select value="{{st.course}}" name="course" id="" class="border border-dark form-control">
+        
+        {%if st.course%}
+        <option value="{{st.course}}">{{st.course}}</option>
+        {%else%}
+        <option value="">--Select Course--</option>
+        {%endif%}
+        
+        {%for c in cr%}
+        {%if st.course != c.name%}
+        <option value="{{c.name}}">{{c.name}}</option>
+        {%endif%}
+        {%endfor%}
+        
+      </select>
+      <br>
+      <label for="">Select Branch:</label>
+      <select value="{{st.branch}}" name="branch" id="" class="border border-dark form-control">
+        
+        {%if st.branch%}
+        <option value="{{st.branch}}">{{st.branch}}</option>
+        {%else%}
+        <option value="">--Select Branch--</option>
+        {%endif%}
+        
+        {%for b in br%}
+        {%if st.branch != b.name%}
+        <option value="{{b.name}}">{{b.name}}</option>
+        {%endif%}
+        {%endfor%}
+        
+      </select>
+      <br>
+      <label for="">Select Session:</label>
+      <select value="{{st.session}}" name="session" id="" class="border border-dark form-control">
+        
+        {%if st.session%}
+        <option value="{{st.session}}">{{st.session}}</option>
+        {%else%}
+        <option value="">--Select Session--</option>
+        {%endif%}
+        
+        {%for s in se%}
+        {%if st.session != s.name%}
+        <option value="{{s.name}}">{{s.name}}</option>
+        {%endif%}
+        {%endfor%}
+        
+      </select>
+      <br>
+      <label for="">Enter Subject Name:</label>
+      <input value="{{st.subject}}" type="text" name="subject" class="border border-dark form-control">
+      <br>
+      <label for="">Enter File Name:</label>
+      <input value="{{st.file_name}}" type="text" name="file_name" class="border border-dark form-control">
+      <br>
+      <label for="">Upload File:</label>
+      <input type="file" name="file" class="border border-dark form-control">
+      
+      {%if st.file%}
+      <small>If you want to change the file then only upload it. Otherwise leave it.</small>
+      {%endif%}
+      <br><br>
+      
+      {%if st%}
+      <input type="submit" value="Update Study Material" class="btn btn-dark form-control">
+      {%else%}
+      <input type="submit" value="Add Study Material" class="btn btn-dark form-control">
+      {%endif%}
+      
+    </form>
+  </div>
+</div>
+
+{%endblock%}

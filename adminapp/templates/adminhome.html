@@ -1,0 +1,64 @@
+{%extends 'adminparent.html'%}
+{%block body%}
+
+<div class="row">
+  <div class="col-sm-12">
+    <h1 class="text-center text-light">Admin Home</h1>
+  </div>
+</div>
+
+
+<div class="row mt-5">
+  <div class="col-sm-11 mx-auto bg-light p-5 rounded-5 shadow-lg">
+    <div class="row my-5">
+      <div class="col-md-5 mx-auto text-light p-5 bg-dark rounded-5 shadow-lg d-flex justify-content-between">
+        <i class="fa fa-book fs-1 my-auto"></i>
+        <div class="my-auto">
+          <h4>{{stl}}</h4>
+          <h5>Study Material</h5>
+        </div>
+      </div>
+      <div class="col-md-5 mx-auto text-light p-5 bg-dark rounded-5 shadow-lg d-flex justify-content-between">
+        <i class="fa fa-user fs-1 my-auto"></i>
+        <div class="my-auto">
+          <h4>{{stul}}</h4>
+          <h5>Student</h5>
+        </div>
+      </div>
+    </div>
+    <div class="row my-5">
+      <div class="col-md-5 mx-auto text-light p-5 bg-dark rounded-5 shadow-lg d-flex justify-content-between">
+        <i class="fa fa-newspaper fs-1 my-auto"></i>
+        <div class="my-auto">
+          <h4>{{nl}}</h4>
+          <h5>News</h5>
+        </div>
+      </div>
+      <div class="col-md-5 mx-auto text-light p-5 bg-dark rounded-5 shadow-lg d-flex justify-content-between">
+        <i class="fa fa-message fs-1 my-auto"></i>
+        <div class="my-auto">
+          <h4>{{fel}}</h4>
+          <h5>Feedback</h5>
+        </div>
+      </div>
+    </div>
+    <div class="row my-5">
+      <div class="col-md-5 mx-auto text-light p-5 bg-dark rounded-5 shadow-lg d-flex justify-content-between">
+        <i class="fa fa-message fs-1 my-auto"></i>
+        <div class="my-auto">
+          <h4>{{col}}</h4>
+          <h5>Complain</h5>
+        </div>
+      </div>
+      <div class="col-md-5 mx-auto text-light p-5 bg-dark rounded-5 shadow-lg d-flex justify-content-between">
+        <i class="fa fa-message fs-1 my-auto"></i>
+        <div class="my-auto">
+          <h4>{{sul}}</h4>
+          <h5>Suggestion</h5>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+{%endblock%}

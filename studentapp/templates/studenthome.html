@@ -1,0 +1,81 @@
+{%extends 'studentparent.html'%}
+{%block body%}
+
+<div class="row">
+  <div class="col-sm-12">
+    <h1 class="text-center text-light">Student Home</h1>
+  </div>
+</div>
+
+<div class="row p-2">
+  <div class="col-md-5 bg-light p-4 rounded-4 mx-auto">
+    <div class="card mb-3" style="max-width: 540px;">
+      <div class="row g-0">
+        <div class="col-md-4">
+          <img src="/media/{{stu.pic}}" class="img-fluid rounded-start" alt="...">
+        </div>
+        <div class="col-md-8">
+          <div class="card-body">
+            <h5 class="card-title">{{stu.name}}</h5>
+            <h5 class="card-title"><b>Number: </b><span>{{stu.number}}</span></h5>
+            <h5 class="card-title"><b>Email: </b><span>{{stu.email}}</span></h5>
+            <h5 class="card-title"><b>Gender: </b><span>{{stu.gender}}</span></h5>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card mb-3" style="max-width: 540px;">
+      <div class="row g-0">
+        <div class="col-md-12">
+          <div class="card-body">
+            <p class="card-title"><b>Father's Name: </b><span>{{stu.fname}}</span></p>
+            <p class="card-title"><b>Mother's Name: </b><span>{{stu.mname}}</span></p>
+            <p class="card-title"><b>Course: </b><span>{{stu.course}}</span></p>
+            <p class="card-title"><b>Branch: </b><span>{{stu.branch}}</span></p>
+            <p class="card-title"><b>Session: </b><span>{{stu.session}}</span></p>
+            <p class="card-title"><b>Address: </b><span>{{stu.address}}</span></p>
+            <p class="card-title"><b>Reg Date: </b><span>{{stu.regdate}}</span></p>
+            <a href="" class="btn btn-sm btn-warning"><i class="fa fa-edit"></i> Edit</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="col-md-6 bg-light p-5 rounded-4 ms-auto">
+    <div class="row">
+      <div class="col-md-5 bg-dark text-light shadow-lg rounded-5 p-4 mx-auto d-flex justify-content-between">
+        <i class="fa fa-book fs-1 my-auto"></i>
+        <div class="my-auto">
+          <h4>{{stl}}</h4>
+          <h5>Study Material</h5>
+        </div>
+      </div>
+      <div class="col-md-5 bg-dark text-light shadow-lg rounded-5 p-4 mx-auto d-flex justify-content-between">
+        <i class="fa fa-book fs-1 my-auto"></i>
+        <div class="my-auto">
+          <h4>{{nl}}</h4>
+          <h5>News</h5>
+        </div>
+      </div>
+    </div>
+    
+    <div class="row my-5">
+      <div class="col-md-5 bg-dark text-light shadow-lg rounded-5 p-4 mx-auto d-flex justify-content-between">
+        <i class="fa fa-message fs-1 my-auto"></i>
+        <div class="my-auto">
+          <h4>{{fel}}</h4>
+          <h5>Feedbacks</h5>
+        </div>
+      </div>
+      <div class="col-md-5 bg-dark text-light shadow-lg rounded-5 p-4 mx-auto d-flex justify-content-between">
+        <i class="fa fa-book fs-1 my-auto"></i>
+        <div class="my-auto">
+          <h4>5</h4>
+          <h5>Study Material</h5>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+{%endblock%}
